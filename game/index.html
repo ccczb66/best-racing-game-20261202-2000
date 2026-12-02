@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ridge Rally</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #10141a;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: sans-serif;
+  }
+  canvas {
+    display: block;
+    background: #57a05e;
+  }
+  #selftest-result {
+    color: #ffffff;
+    font: bold 18px sans-serif;
+    padding: 8px 0;
+    min-height: 24px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="selftest-result"></div>
+<script src="src/track.js"></script>
+<script src="src/main.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/selftest.js"></script>
+</body>
+</html>
